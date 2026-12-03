@@ -1,0 +1,102 @@
+"set","variable","mean_importance"
+"A: questionnaire risk factors","miss_iud",0.0020180835387565
+"A: questionnaire risk factors","Hormonal_Contraceptives_years",0.00188290491261088
+"A: questionnaire risk factors","miss_hormonal",0.00176323013423827
+"A: questionnaire risk factors","miss_std",0.00146298799821338
+"A: questionnaire risk factors","Age",0.00123613263872024
+"A: questionnaire risk factors","STDs_Number_of_diagnosis",0.00101539538566889
+"A: questionnaire risk factors","Num_of_pregnancies",0.000721620631889206
+"A: questionnaire risk factors","STDs_number",0.000571556466897667
+"A: questionnaire risk factors","STDs",0.000559105799889521
+"A: questionnaire risk factors","STDs_condylomatosis",0.000429535983532495
+"A: questionnaire risk factors","STDs_vulvo_perineal_condylomatosis",0.000424797079603868
+"A: questionnaire risk factors","Smokes_packs_year",0.000335983919006706
+"A: questionnaire risk factors","Number_of_sexual_partners",0.00027187720668497
+"A: questionnaire risk factors","First_sexual_intercourse",0.00026699576505099
+"A: questionnaire risk factors","STDs_syphilis",0.000208481233246022
+"A: questionnaire risk factors","IUD",0.000198810951806237
+"A: questionnaire risk factors","STDs_HIV",0.000185636127134887
+"A: questionnaire risk factors","Smokes_years",0.000174976084214635
+"A: questionnaire risk factors","Hormonal_Contraceptives",0.000132418243630475
+"A: questionnaire risk factors","miss_pregnancy",6.28189942996505e-05
+"A: questionnaire risk factors","IUD_years",5.84285362010527e-05
+"A: questionnaire risk factors","miss_partners",4.23939401794135e-05
+"A: questionnaire risk factors","STDs_vaginal_condylomatosis",3.48738560090274e-05
+"A: questionnaire risk factors","STDs_HPV",2.14996854952792e-06
+"A: questionnaire risk factors","STDs_Hepatitis_B",0
+"A: questionnaire risk factors","STDs_genital_herpes",0
+"A: questionnaire risk factors","STDs_molluscum_contagiosum",0
+"A: questionnaire risk factors","STDs_pelvic_inflammatory_disease",0
+"A: questionnaire risk factors","Smokes",-5.15597644370258e-05
+"B: A + Dx variables","miss_iud",0.00182302293107915
+"B: A + Dx variables","miss_hormonal",0.00165790903947155
+"B: A + Dx variables","Hormonal_Contraceptives_years",0.00158635393593012
+"B: A + Dx variables","miss_std",0.00131705063400553
+"B: A + Dx variables","Dx",0.00105881284445502
+"B: A + Dx variables","Age",0.000921366592080993
+"B: A + Dx variables","Dx_Cancer",0.000918127215963347
+"B: A + Dx variables","STDs_Number_of_diagnosis",0.000897266883384789
+"B: A + Dx variables","Dx_HPV",0.000814512502926692
+"B: A + Dx variables","Num_of_pregnancies",0.000584649207158805
+"B: A + Dx variables","STDs_number",0.000529739532968194
+"B: A + Dx variables","STDs",0.000484508113715478
+"B: A + Dx variables","STDs_condylomatosis",0.000371600242532698
+"B: A + Dx variables","STDs_vulvo_perineal_condylomatosis",0.000360368458054233
+"B: A + Dx variables","Number_of_sexual_partners",0.000288201758206995
+"B: A + Dx variables","Smokes_packs_year",0.000264543176459162
+"B: A + Dx variables","Dx_CIN",0.000240358386662938
+"B: A + Dx variables","Smokes_years",0.000218146966125826
+"B: A + Dx variables","STDs_HIV",0.000190789643244749
+"B: A + Dx variables","STDs_syphilis",0.000182154429349076
+"B: A + Dx variables","First_sexual_intercourse",0.000159525315601939
+"B: A + Dx variables","Hormonal_Contraceptives",4.95300178720776e-05
+"B: A + Dx variables","miss_partners",2.85421954110302e-05
+"B: A + Dx variables","STDs_vaginal_condylomatosis",2.71851076900003e-05
+"B: A + Dx variables","IUD",9.34094446981903e-06
+"B: A + Dx variables","STDs_HPV",4.29934825040806e-06
+"B: A + Dx variables","STDs_Hepatitis_B",0
+"B: A + Dx variables","STDs_genital_herpes",0
+"B: A + Dx variables","STDs_molluscum_contagiosum",0
+"B: A + Dx variables","STDs_pelvic_inflammatory_disease",0
+"B: A + Dx variables","miss_pregnancy",-1.16759186544158e-05
+"B: A + Dx variables","Smokes",-1.6375097123602e-05
+"B: A + Dx variables","IUD_years",-0.00010137102214616
+"C: B + screening test results","Schiller",0.0424305138411099
+"C: B + screening test results","Hinselmann",0.00860905819009193
+"C: B + screening test results","Citology",0.00137971561818536
+"C: B + screening test results","Age",0.00134598521354751
+"C: B + screening test results","First_sexual_intercourse",0.000703611094851964
+"C: B + screening test results","Num_of_pregnancies",0.000551180181850534
+"C: B + screening test results","Dx",0.000423656925765659
+"C: B + screening test results","Dx_CIN",0.000390740720768364
+"C: B + screening test results","Smokes_years",0.000366635480828967
+"C: B + screening test results","miss_std",0.000361936265971867
+"C: B + screening test results","Smokes_packs_year",0.000342953734007596
+"C: B + screening test results","Hormonal_Contraceptives_years",0.00023674084088803
+"C: B + screening test results","miss_hormonal",0.000231738663654229
+"C: B + screening test results","miss_iud",0.000203738562127299
+"C: B + screening test results","Dx_Cancer",8.36315377711452e-05
+"C: B + screening test results","Dx_HPV",4.99398042717586e-05
+"C: B + screening test results","STDs_syphilis",4.18633111871984e-05
+"C: B + screening test results","miss_partners",7.07659849232489e-06
+"C: B + screening test results","STDs_vaginal_condylomatosis",4.66699076324728e-08
+"C: B + screening test results","STDs_HPV",0
+"C: B + screening test results","STDs_Hepatitis_B",0
+"C: B + screening test results","STDs_genital_herpes",0
+"C: B + screening test results","STDs_molluscum_contagiosum",0
+"C: B + screening test results","STDs_pelvic_inflammatory_disease",0
+"C: B + screening test results","STDs_Number_of_diagnosis",-7.79684535184473e-06
+"C: B + screening test results","STDs_HIV",-1.54843382079792e-05
+"C: B + screening test results","STDs",-2.09874606423612e-05
+"C: B + screening test results","STDs_vulvo_perineal_condylomatosis",-2.8294388240709e-05
+"C: B + screening test results","Smokes",-4.66110419782097e-05
+"C: B + screening test results","STDs_number",-4.8091836928055e-05
+"C: B + screening test results","Number_of_sexual_partners",-6.21425393525631e-05
+"C: B + screening test results","STDs_condylomatosis",-6.33877531998449e-05
+"C: B + screening test results","Hormonal_Contraceptives",-7.5063203114225e-05
+"C: B + screening test results","IUD",-0.00010424526862949
+"C: B + screening test results","IUD_years",-0.000151404372124356
+"C: B + screening test results","miss_pregnancy",-0.000206751174440126
+"D: screening test results only","Schiller",0.0456944304810174
+"D: screening test results only","Hinselmann",0.00568082776060612
+"D: screening test results only","Citology",0.000730786873465469

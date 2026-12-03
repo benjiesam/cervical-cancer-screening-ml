@@ -1,0 +1,71 @@
+"model","set","metric","mean","lo","hi"
+"Elastic-net logistic","A: questionnaire risk factors","brier",0.0595998309905486,0.0588548738884798,0.0607931537200624
+"Elastic-net logistic","A: questionnaire risk factors","cal_intercept",0.012802484657532,0.000335979079520151,0.0254400305994373
+"Elastic-net logistic","A: questionnaire risk factors","cal_slope",0.823691693693302,0.581012967218899,1.05640623538498
+"Elastic-net logistic","A: questionnaire risk factors","mean_pred",0.0633594256719148,0.0626220448313081,0.0640830343786678
+"Elastic-net logistic","A: questionnaire risk factors","pr_auc",0.105535802383195,0.083458755817641,0.122304406478793
+"Elastic-net logistic","A: questionnaire risk factors","roc_auc",0.60706102117061,0.558496547039511,0.650809464508095
+"Elastic-net logistic","A: questionnaire risk factors","scaled_brier",0.00656062535206182,-0.0133302663913968,0.0189779377054493
+"Elastic-net logistic","B: A + Dx variables","brier",0.0594427197993655,0.0577096026954912,0.0607742951007564
+"Elastic-net logistic","B: A + Dx variables","cal_intercept",0.0209139535466921,-0.0122852245153982,0.0528711066266482
+"Elastic-net logistic","B: A + Dx variables","cal_slope",0.807425122349909,0.63353478183699,0.976254617995873
+"Elastic-net logistic","B: A + Dx variables","mean_pred",0.062926334910294,0.0611122883819599,0.0647964260518533
+"Elastic-net logistic","B: A + Dx variables","pr_auc",0.133248814721786,0.117752610120359,0.156321055137098
+"Elastic-net logistic","B: A + Dx variables","roc_auc",0.65215668515793,0.619200724555644,0.698856560624929
+"Elastic-net logistic","B: A + Dx variables","scaled_brier",0.00917943216619331,-0.0130159216246635,0.0380678827414561
+"Elastic-net logistic","C: B + screening test results","brier",0.0283904238144112,0.0276949176326804,0.0289301128574695
+"Elastic-net logistic","C: B + screening test results","cal_intercept",0.0248059964626051,0.00150824856977964,0.0523583002979347
+"Elastic-net logistic","C: B + screening test results","cal_slope",1.06485207987252,1.0303890053489,1.10024779110615
+"Elastic-net logistic","C: B + screening test results","mean_pred",0.0633536680928827,0.0624993747583843,0.0640557021133293
+"Elastic-net logistic","C: B + screening test results","pr_auc",0.625160854096586,0.579769271247482,0.653418243257191
+"Elastic-net logistic","C: B + screening test results","roc_auc",0.927927091588362,0.905230386052304,0.94638288237292
+"Elastic-net logistic","C: B + screening test results","scaled_brier",0.526774415104445,0.517778611986728,0.538367455130884
+"Elastic-net logistic","D: screening test results only","brier",0.0280472026910178,0.0272142176554362,0.0287404551340793
+"Elastic-net logistic","D: screening test results only","cal_intercept",-0.000298931652691688,-0.0422998506762945,0.0307419920403276
+"Elastic-net logistic","D: screening test results only","cal_slope",1.05564911500644,1.02832992256886,1.07644484529711
+"Elastic-net logistic","D: screening test results only","mean_pred",0.0641041274211148,0.0631606577012416,0.0653363585922519
+"Elastic-net logistic","D: screening test results only","pr_auc",0.607115255264306,0.584475158451874,0.638481419918778
+"Elastic-net logistic","D: screening test results only","roc_auc",0.917614626967055,0.902513302388769,0.932220083776746
+"Elastic-net logistic","D: screening test results only","scaled_brier",0.532495394048898,0.520939920450032,0.546379999409112
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","brier",0.222839893213767,0.220755045996379,0.226734364331615
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","cal_intercept",-2.63796328018538,-2.66416165883815,-2.60777920736147
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","cal_slope",0.571535186275264,0.394938960372928,0.75101300055032
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","mean_pred",0.436815426900383,0.426814346117587,0.44118201272673
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","pr_auc",0.0947639204901118,0.0757547891665604,0.113299269605675
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","roc_auc",0.588925619834711,0.535344729989811,0.632480470961168
+"Elastic-net logistic + SMOTE","A: questionnaire risk factors","scaled_brier",-2.71440523373304,-2.77932019888642,-2.67965397216977
+"Elastic-net logistic + SMOTE","C: B + screening test results","brier",0.0446820996249951,0.0431001567329227,0.0459862320587401
+"Elastic-net logistic + SMOTE","C: B + screening test results","cal_intercept",-2.41761508809439,-2.57547391432177,-2.30093717402513
+"Elastic-net logistic + SMOTE","C: B + screening test results","cal_slope",0.868622491825733,0.831164206260043,0.913791928844644
+"Elastic-net logistic + SMOTE","C: B + screening test results","mean_pred",0.151527274748837,0.1469058502453,0.15746929518687
+"Elastic-net logistic + SMOTE","C: B + screening test results","pr_auc",0.597055391155427,0.563403287386967,0.631099651983016
+"Elastic-net logistic + SMOTE","C: B + screening test results","roc_auc",0.933244650741537,0.921419676214197,0.940993999773576
+"Elastic-net logistic + SMOTE","C: B + screening test results","scaled_brier",0.255216728442547,0.233478805903083,0.28158533270383
+"Random forest","A: questionnaire risk factors","brier",0.059128571737906,0.0581365217105493,0.0603121241913906
+"Random forest","A: questionnaire risk factors","cal_intercept",-0.00438768633967033,-0.0284995977651116,0.0185940897561614
+"Random forest","A: questionnaire risk factors","cal_slope",0.876857962370062,0.575885852421489,1.10384159191845
+"Random forest","A: questionnaire risk factors","mean_pred",0.0643596944303526,0.0630272483334661,0.0657628209670789
+"Random forest","A: questionnaire risk factors","pr_auc",0.11311529489856,0.0983868757153766,0.133437293288783
+"Random forest","A: questionnaire risk factors","roc_auc",0.653304653005774,0.625382089890185,0.679384127702932
+"Random forest","A: questionnaire risk factors","scaled_brier",0.0144158069769304,-0.0053122289874532,0.0309517860630624
+"Random forest","B: A + Dx variables","brier",0.057858653195627,0.0572081882733255,0.0585948747332799
+"Random forest","B: A + Dx variables","cal_intercept",0.00426865202112158,-0.0114152272617779,0.0213854034322017
+"Random forest","B: A + Dx variables","cal_slope",1.00164159085918,0.813006473742745,1.15141518200801
+"Random forest","B: A + Dx variables","mean_pred",0.0638581923346942,0.062880085772573,0.0647585172911069
+"Random forest","B: A + Dx variables","pr_auc",0.14625545547192,0.125364173632988,0.16087829815826
+"Random forest","B: A + Dx variables","roc_auc",0.685730782293671,0.655870032831428,0.717196875353787
+"Random forest","B: A + Dx variables","scaled_brier",0.0355834355008372,0.0233117318430816,0.0464257056029805
+"Random forest","C: B + screening test results","brier",0.0295288135656471,0.0287555059215643,0.031727945093635
+"Random forest","C: B + screening test results","cal_intercept",-0.00514118675003104,-0.0322945703293974,0.0222196914417084
+"Random forest","C: B + screening test results","cal_slope",0.984273779305695,0.908414139994108,1.03177667955913
+"Random forest","C: B + screening test results","mean_pred",0.0642641242585178,0.0633947489094171,0.0651197671334216
+"Random forest","C: B + screening test results","pr_auc",0.600798793124204,0.537813459968103,0.623361535643943
+"Random forest","C: B + screening test results","roc_auc",0.955555303973735,0.941073248047096,0.959923015962867
+"Random forest","C: B + screening test results","scaled_brier",0.507799173333159,0.471142964521438,0.520689046501925
+"Random forest","D: screening test results only","brier",0.0279020299631563,0.0270984461702172,0.0293956506243053
+"Random forest","D: screening test results only","cal_intercept",-0.016125393406439,-0.0472375869780619,0.0044487851335808
+"Random forest","D: screening test results only","cal_slope",0.982961975745629,0.961274393236617,0.992988654641246
+"Random forest","D: screening test results only","mean_pred",0.0645418871100645,0.0639800655718713,0.0653723932817005
+"Random forest","D: screening test results only","pr_auc",0.575473664287266,0.530888761078171,0.622224969296309
+"Random forest","D: screening test results only","roc_auc",0.906121363070305,0.883810709838107,0.92071776293445
+"Random forest","D: screening test results only","scaled_brier",0.534915204668924,0.51001879890884,0.54830973561753

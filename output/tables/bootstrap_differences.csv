@@ -1,0 +1,13 @@
+"comparison","metric","estimate","lo","hi"
+"Elastic-net logistic [C] minus Elastic-net logistic [D]","d_roc",0.0103124646213065,-0.0128860806068154,0.0387728970904563
+"Elastic-net logistic [C] minus Elastic-net logistic [D]","d_pr",0.0180455988322796,-0.0276267764122341,0.0477371922839397
+"Elastic-net logistic [C] minus Elastic-net logistic [D]","d_brier",0.000343221123393415,-0.000592502275457941,0.00122045927469803
+"Random forest [C] minus Random forest [D]","d_roc",0.0494339409034303,0.0135613042001586,0.0911128438809012
+"Random forest [C] minus Random forest [D]","d_pr",0.0253251288369388,-0.0694096208847499,0.0740440442439945
+"Random forest [C] minus Random forest [D]","d_brier",0.0016267836024908,-0.00095125328764638,0.00399614553748882
+"Random forest [B] minus Elastic-net logistic [A]","d_roc",0.0786697611230612,0.0111725914185442,0.142196762141968
+"Random forest [B] minus Elastic-net logistic [A]","d_pr",0.0407196530887252,-0.00546439783348141,0.094415669427214
+"Random forest [B] minus Elastic-net logistic [A]","d_brier",-0.0017411777949216,-0.00363470345567571,6.27982329509975e-05
+"Elastic-net logistic [A] minus Elastic-net logistic + SMOTE [A]","d_roc",0.0181354013358995,-0.0117127533114458,0.0524157704064304
+"Elastic-net logistic [A] minus Elastic-net logistic + SMOTE [A]","d_pr",0.0107718818930827,-0.000706088443069958,0.0363282012451942
+"Elastic-net logistic [A] minus Elastic-net logistic + SMOTE [A]","d_brier",-0.163240062223218,-0.171291355012935,-0.154974055391223
