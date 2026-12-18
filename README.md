@@ -84,3 +84,7 @@ Rscript R/run_all.R   # about 4 minutes on 2 cores; seeded and reproducible
 | `R/run_all.R` | Runs everything and records `output/sessionInfo.txt` |
 
 On Windows the repeats run serially; results are identical, only slower.
+
+## AI use
+
+I used AI coding tools (Claude, by Anthropic) to write much of the R code and this README, and I checked each result against the data myself.
